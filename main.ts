@@ -35,7 +35,7 @@ const MIN_BUYS = 12;
 const MIN_BUYERS = 3;
 // Entry: net SOL flowing into the coin across the window, in lamports.
 const MIN_NET_INFLOW = 1_000_000_000n;
-// Entry: price rise across the window, as a fraction (0.12 .. 1.00).
+// Entry: price rise across the window, as a fraction (0.20 .. 1.00).
 const MIN_RISE = 0.12;
 const MAX_RISE = 1.0;
 // Entry: current price must be at least this fraction of the window high.
